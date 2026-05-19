@@ -1,0 +1,60 @@
+{% extends 'base.html' %}
+{% block content %}
+
+<div class="container mt-4">
+    <div class="card shadow">
+        <div class="card-header bg-primary text-white">
+            <h4>Nouvel Employé</h4>
+        </div>
+        <div class="card-body">
+            <form method="POST">
+                <div class="row">
+                    <div class="col-md-6 mb-3">
+                        <label class="form-label fw-bold">Nom</label>
+                        <input type="text" name="nom" class="form-control" required>
+                    </div>
+                    <div class="col-md-6 mb-3">
+                        <label class="form-label fw-bold">Prénom</label>
+                        <input type="text" name="prenom" class="form-control" required>
+                    </div>
+                </div>
+
+                <div class="row">
+                    <div class="col-md-6 mb-3">
+                        <label class="form-label fw-bold">Grade</label>
+                        <select name="grade_id" class="form-select" required>
+                            {% for g in grades %}
+                            <option value="{{ g['id'] }}">{{ g['nom_grade'] }}</option>
+                            {% endfor %}
+                        </select>
+                    </div>
+                    <div class="col-md-6 mb-3">
+                        <label class="form-label fw-bold">Échelon</label>
+                        <select name="echelon_id" class="form-select" required>
+                            {% for e in echelons %}
+                            <option value="{{ e['id'] }}">Échelon {{ e['numero'] }}</option>
+                            {% endfor %}
+                        </select>
+                    </div>
+                </div>
+
+                <div class="row">
+                    <div class="col-md-6 mb-3">
+                        <label class="form-label fw-bold">Date de Recrutement</label>
+                        <input type="date" name="date_recrutement" class="form-control" required>
+                    </div>
+                    <div class="col-md-6 mb-3">
+                        <label class="form-label fw-bold">Poste</label>
+                        <input type="text" name="poste" class="form-control" required>
+                    </div>
+                </div>
+
+                <button type="submit" class="btn btn-primary btn-lg px-5">
+                    Enregistrer l'Employé
+                </button>
+            </form>
+        </div>
+    </div>
+</div>
+
+{% endblock %}

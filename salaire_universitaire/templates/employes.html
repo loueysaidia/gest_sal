@@ -1,0 +1,36 @@
+{% extends 'base.html' %}
+{% block content %}
+
+<h2 class="mb-4">Liste des Employés</h2>
+
+<table class="table table-hover table-bordered">
+    <thead class="table-dark">
+        <tr>
+            <th>Nom & Prénom</th>
+            <th>Grade</th>
+            <th>Échelon</th>
+            <th>Date Recrutement</th>
+            <th>Actions</th>
+        </tr>
+    </thead>
+    <tbody>
+        {% for emp in employes %}
+        <tr>
+            <td><strong>{{ emp['nom'] }} {{ emp['prenom'] }}</strong></td>
+            <td>{{ emp['nom_grade'] }}</td>
+            <td>Échelon {{ emp['echelon_id'] }}</td>
+            <td>{{ emp['date_recrutement'] }}</td>
+            <td>
+                <a href="{{ url_for('calcul_salaire_page', employe_id=emp['id']) }}" class="btn btn-sm btn-primary">
+                    <i class="fas fa-calculator"></i> Calculer
+                </a>
+                <a href="{{ url_for('fiche_paie', employe_id=emp['id']) }}" class="btn btn-sm btn-success">
+                    <i class="fas fa-file-invoice"></i> Fiche
+                </a>
+            </td>
+        </tr>
+        {% endfor %}
+    </tbody>
+</table>
+
+{% endblock %}

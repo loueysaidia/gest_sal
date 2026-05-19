@@ -1,0 +1,66 @@
+:root {
+    --primary: #003087;     /* Bleu Université */
+    --accent: #e67e22;      /* Orange */
+    --light: #f8f9fa;
+    --success: #27ae60;
+}
+
+body {
+    background: linear-gradient(135deg, #f0f4f8 0%, #e8f0f7 100%);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.sidebar {
+    background: white;
+    box-shadow: 4px 0 15px rgba(0, 48, 135, 0.1);
+    height: 100vh;
+    position: fixed;
+    width: 260px;
+}
+
+.main-content {
+    margin-left: 260px;
+    padding: 2rem;
+}
+
+.card {
+    border: none;
+    border-radius: 15px;
+    box-shadow: 0 8px 25px rgba(0, 48, 135, 0.12);
+    transition: all 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 35px rgba(0, 48, 135, 0.18);
+}
+
+.btn-primary {
+    background-color: var(--primary);
+    border-radius: 50px;
+    padding: 10px 25px;
+}
+
+.btn-success {
+    border-radius: 50px;
+}
+
+.table th {
+    background-color: #003087;
+    color: white;
+}
+
+h1, h2, h3 {
+    color: #003087;
+    font-weight: 600;
+}
+
+.badge {
+    border-radius: 30px;
+}
+
+.logo-title {
+    font-size: 1.6rem;
+    font-weight: bold;
+    color: #003087;
+}

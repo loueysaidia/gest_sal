@@ -1,0 +1,16 @@
+{% extends 'base.html' %}
+{% block content %}
+
+<div class="card shadow">
+    <div class="card-header bg-primary text-white">
+        <h4>Fiche de Paie - {{ result.employe.nom }} {{ result.employe.prenom }}</h4>
+    </div>
+    <div class="card-body">
+        <h5 class="text-center">Université de Guelma - Bulletin de Salaire</h5>
+        <!-- Vous pouvez améliorer avec plus de détails -->
+        <hr>
+        <p><strong>Salaire Net :</strong> <span class="fs-3 text-success">{{ result.net }} DA</span></p>
+    </div>
+</div>
+
+{% endblock %}

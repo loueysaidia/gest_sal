@@ -1,0 +1,20 @@
+{% extends 'base.html' %}
+{% block content %}
+
+<h2>Calcul de Salaire - {{ result.employe.nom }} {{ result.employe.prenom }}</h2>
+
+<div class="card mt-4">
+    <div class="card-body">
+        <h4>Détail du Calcul</h4>
+        <table class="table table-bordered">
+            <tr><th>Indice Total</th><td><strong>{{ result.indice_total }}</strong></td></tr>
+            <tr><th>Salaire de Base</th><td>{{ result.salaire_base }} DA</td></tr>
+            <tr><th>Brut</th><td class="fw-bold">{{ result.brut }} DA</td></tr>
+            <tr><th>CNAS (9%)</th><td class="text-danger">- {{ result.cnas }} DA</td></tr>
+            <tr><th>IRG</th><td class="text-danger">- {{ result.irg }} DA</td></tr>
+            <tr class="table-success"><th>Salaire Net</th><td><strong>{{ result.net }} DA</strong></td></tr>
+        </table>
+    </div>
+</div>
+
+{% endblock %}

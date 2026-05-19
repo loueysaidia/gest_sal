@@ -1,0 +1,32 @@
+{% extends 'base.html' %}
+{% block content %}
+
+<div class="container d-flex justify-content-center align-items-center" style="min-height: 100vh;">
+    <div class="card shadow-lg" style="max-width: 420px; width: 100%;">
+        <div class="card-body p-5">
+            <div class="text-center mb-4">
+                <h2 class="text-primary"><i class="fas fa-university"></i> Université de Guelma</h2>
+                <h4 class="text-muted">Gestion des Salaires</h4>
+            </div>
+
+            <form method="POST">
+                <div class="mb-3">
+                    <label class="form-label">Nom d'utilisateur</label>
+                    <input type="text" name="username" class="form-control form-control-lg" required>
+                </div>
+                <div class="mb-4">
+                    <label class="form-label">Mot de passe</label>
+                    <input type="password" name="password" class="form-control form-control-lg" required>
+                </div>
+                <button type="submit" class="btn btn-primary btn-lg w-100">Se Connecter</button>
+            </form>
+
+            <div class="text-center mt-4 small text-muted">
+                <strong>Admin :</strong> admin / admin123<br>
+                <strong>Gestionnaire :</strong> paie / paie123
+            </div>
+        </div>
+    </div>
+</div>
+
+{% endblock %}
